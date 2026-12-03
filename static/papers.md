@@ -10,6 +10,10 @@ Here is a full list of papers about 𝜑-calculus,
 [Polystat](https://www.polystat.org),
 and other related projects (in reverse chronological order):
 
+* Yegor Bugayenko, Maxim Trunnikov, Vladimir Zakharov (2027),
+[Fusing All Sink-Free Java Stream Operations into mapMulti](https://github.com/objectionary/saner27-paper),
+accepted to the IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER'27).
+
 * Yegor Bugayenko, Maxim Trunnikov, Vladimir Zakharov (2026),
 [Compile-Time Java Stream Fusion via mapMulti](https://dl.acm.org/doi/10.1145/3814987.3814988),
 Proceedings of the 15th ACM SIGPLAN International Workshop on the State Of the Art in Program Analysis (SOAP'26).
